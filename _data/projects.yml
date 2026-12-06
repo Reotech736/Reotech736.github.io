@@ -1,9 +1,9 @@
-- name: discord-chatgpt-bot
-  url: https://github.com/Reotech736/discord-chatgpt-bot
-  description: Discord上でAPIを叩いてChatGPTを使うBot
-- name: discord-knowledge-vault-bot
-  url: https://github.com/Reotech736/discord-knowledge-vault-bot
-  description: 個人用のナレッジベースにDiscordからアクセスするBot
-- name: Reotech736.github.io
-  url: https://github.com/Reotech736/Reotech736.github.io
-  description: このブログ（Jekyll + GitHub Pages）
+- name: Linux Server Monitoring
+  url: https://github.com/Reotech736/linux-monitoring-gpt
+  description: 自宅LinuxサーバーのメトリクスをAWSへ収集し、MCP経由でChatGPTから状態を確認する監視基盤。実データの取得まで確認済み。
+- name: ステラクエスト
+  url: https://github.com/Reotech736/aws-stella-quest-duel
+  description: ボードゲームを二人対戦のWebアプリに。ReactとAWSのサーバーレス構成で開発し、限定ベータで対戦を検証中。
+- name: roBa アルミケース設計
+  url: https://github.com/Reotech736/roba-v3-lp-cnc-case
+  description: 分割キーボードroBa v3向けのCNC加工用アルミケースをFusionで設計中。左右の形状や部品配置を検証する試作段階。
